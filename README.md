@@ -1,7 +1,9 @@
 <!-- ========== HEADER BANNER ========== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Madhurima%20Kole&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=BSc%20Computer%20Science%20%28Hons%29%20%7C%20Aspiring%20Data%20Scientist%20%26%20App%20Developer&descSize=16&descAlignY=58" alt="Madhurima Kole banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=200&section=header&text=Madhurima%20Kole&fontSize=50&fontColor=ffffff&fontAlignY=40" width="100%" alt="Madhurima Kole" />
+
+### BSc Computer Science (Hons) · Aspiring Data Scientist & App Developer
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Madhurima+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Flutter+%26+Dart+Developer+%F0%9F%93%B1;Data+Science+%26+ML+Enthusiast+%F0%9F%A4%96" alt="Typing animation" />
@@ -109,4 +111,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=100&section=footer" width="100%" alt="footer" />
